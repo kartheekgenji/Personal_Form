@@ -1,66 +1,50 @@
 
-* {
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-    font-family: "Segoe UI", Arial, sans-serif;
-}
-
-body {
-    background: #f4f6f9;
     color: #333;
-    line-height: 1.6;
 }
 
 #navbar {
-    background: #2c3e50;
-    padding: 15px 25px;
+    background-color: #007bff;
+    padding: 15px 20px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
 }
 
-nav a {
-    color: #ecf0f1;
-    margin-right: 20px;
+#navbar a {
+    color: #fff;
     text-decoration: none;
+    margin-right: 15px;
     font-weight: 500;
-    transition: color 0.3s;
+    transition: color 0.3s ease;
 }
 
-nav a:hover {
-    color: #f39c12;
+#navbar a:hover {
+    color: #ffdd57;
 }
 
 .user-info {
-    color: #ecf0f1;
-    font-size: 14px;
-    font-style: italic;
+    color: #fff;
+    font-weight: 500;
 }
 
-/* Container */
 .container {
-    max-width: 650px;
-    margin: 40px auto;
-    background: #fff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    max-width: 600px;
+    margin: 50px auto;
+    background-color: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
 }
 
-/* Heading */
-h2 {
+.container h2 {
     text-align: center;
-    margin-bottom: 25px;
-    color: #2c3e50;
-    font-size: 24px;
-    font-weight: bold;
-}
-
-/* Form */
-.form-container {
-    width: 100%;
+    margin-bottom: 30px;
+    color: #007bff;
 }
 
 .form-container form {
@@ -68,59 +52,51 @@ h2 {
     flex-direction: column;
 }
 
-.form-container label {
-    font-weight: bold;
-    margin: 8px 0 5px;
-    color: #2c3e50;
+.form-container form p {
+    margin-bottom: 15px;
 }
 
-.form-container input,
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="number"],
+.form-container input[type="date"],
+.form-container input[type="file"],
 .form-container select,
 .form-container textarea {
-    padding: 12px;
+    width: 100%;
+    padding: 10px 12px;
     border: 1px solid #ccc;
-    border-radius: 8px;
+    border-radius: 5px;
     font-size: 15px;
-    margin-bottom: 18px;
-    transition: border 0.3s, box-shadow 0.3s;
+    transition: border-color 0.3s ease;
 }
 
 .form-container input:focus,
 .form-container select:focus,
 .form-container textarea:focus {
-    border-color: #3498db;
-    box-shadow: 0 0 6px rgba(52, 152, 219, 0.4);
+    border-color: #007bff;
     outline: none;
 }
 
-/* Button */
-button {
-    background: #3498db;
+.form-container button {
+    background-color: #007bff;
     color: #fff;
     border: none;
-    padding: 14px;
-    border-radius: 8px;
+    padding: 12px;
+    border-radius: 5px;
     font-size: 16px;
-    font-weight: bold;
     cursor: pointer;
-    transition: background 0.3s, transform 0.1s;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
 }
 
-button:hover {
-    background: #2980b9;
+.form-container button:hover {
+    background-color: #0056b3;
 }
 
-button:active {
-    transform: scale(0.98);
-}
-.success {
-    color: green;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
-
-.error {
-    color: red;
-    font-weight: bold;
-    margin-bottom: 10px;
+@media (max-width: 650px) {
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
 }
